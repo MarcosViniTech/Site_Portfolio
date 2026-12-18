@@ -1,4 +1,4 @@
-# Portfólio Pessoal – Desenvolvimento Web
+# Portfólio Pessoal
 
 **Período:** Dez/2026
 
@@ -8,13 +8,11 @@ Projeto pessoal desenvolvido para praticar e aplicar conhecimentos adquiridos no
 
 ## Minha Atuação
 
-- **Desenvolvimento Web:** Criação e estruturação de um site de portfólio utilizando a plataforma Lovable IA.
-- **Design e Organização:** Definição da identidade visual, organização das seções e apresentação das informações de forma intuitiva.
-- **Aplicação de Conhecimentos:** Prática dos conceitos aprendidos durante o curso, explorando recursos de inteligência artificial na criação de interfaces web.
+- **Aplicação de Conhecimentos:** Prática dos conceitos aprendidos durante o curso, explorando recursos de inteligência artificial na criação de interfaces web e prompts.
 
 ## Competências e Conhecimentos Aplicados
 
-- **Técnicos:** Lovable IA, Desenvolvimento Web, Design de Interfaces (UI) e Organização de Conteúdo.
+- **Técnicos:** Lovable IA, Prompts, Desenvolvimento Web, Design de Interfaces (UI) e Organização de Conteúdo.
 - **Comportamentais:** Organização, criatividade e atenção aos detalhes.
 
 ## Links
